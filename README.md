@@ -172,6 +172,7 @@ The identity package contains this README, the license notice, and the eight sup
 
 ```text
 visual-identity/
+├── LICENSE
 ├── README.md
 └── svg/
     ├── solav-brand-signature.svg
