@@ -1,4 +1,6 @@
-<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 1500" width="3000" height="1500">
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 1500" width="3000" height="1500" role="img" aria-labelledby="solav-stacked-title solav-stacked-desc">
+<title id="solav-stacked-title">SOLAV stacked lockup</title>
+<desc id="solav-stacked-desc">The SOLAV symbol, wordmark, and research and publishing initiative descriptor in a stacked arrangement.</desc>
 	<defs>
 		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(909.858,872.058,-1227.234,1280.429,1056.974,54.449)">
 			<stop offset="0" stop-color="#8fb8a9"/>
