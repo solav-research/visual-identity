@@ -90,7 +90,7 @@ The wording and final period are part of the established form. They should be re
 
 ## 6. The eight SVG assets
 
-This package contains **eight SVG files** and no PNG exports. SVG is the master format for this identity because it preserves vector artwork and allows the files to be resized without raster pixelation.
+This repository contains eight primary SVG assets and a matching set of eight dark-background counterparts in `svg/dark-mode/`. All sixteen assets are vector SVG files; no PNG exports are included. SVG is the master format for this identity because it preserves vector artwork and allows the files to be resized without raster pixelation.
 
 ### Main identity compositions
 
@@ -110,6 +110,12 @@ This package contains **eight SVG files** and no PNG exports. SVG is the master 
 | `solav-text-descriptor.svg` | Outlined descriptor for reuse as a separate vector element. |
 | `solav-text-tagline.svg` | Outlined slogan for reuse as a separate vector element. |
 
+### Dark-background counterparts
+
+A matching dark-background set is provided under `svg/dark-mode/`, using the same filenames as the primary assets. These counterparts use white symbol and lettering fills with a restrained dark inner highlight where applicable. They are intended for dark surfaces; they are not separate logo concepts.
+
+The dark-background files are derived directly from the corresponding primary SVGs. Their vector path data, proportions, `viewBox` dimensions, and accessibility labels are preserved; only the colour treatment and the accessible descriptions identifying the dark-background use differ.
+
 The three standalone lettering files are supporting components of the same identity system. They are not additional logo concepts. Use them when a layout requires an individual text element and the relevant complete lockup is not the appropriate composition.
 
 ## 7. Choosing the right composition
@@ -118,7 +124,7 @@ Use the **Primary Symbol** when a compact, standalone mark is sufficient and the
 
 Use the **Social Avatar** for profile images and services that apply circular or rounded cropping. Its additional internal space is intentional and should be preserved.
 
-Use the **Horizontal Lockup** for wide placements such as website headers, document headers, and horizontal signatures.
+Use the **Horizontal Lockup** for wide placements such as website headers, document headers, and horizontal signatures. For a dark surface, use `svg/dark-mode/solav-lockup-horizontal.svg` instead.
 
 Use the **Stacked Lockup** when the available space or surrounding layout favours a centred composition.
 
@@ -138,19 +144,20 @@ To preserve the identity:
 6. Keep the symbol, name, descriptor, and slogan visually aligned and appropriately spaced.
 7. Do not add unapproved shadows, outlines, textures, extra colours, or decorative effects.
 8. Do not treat the five supplied logo compositions and the three standalone lettering assets as eight separate logo concepts.
+9. Choose the primary or dark-background counterpart according to the actual background. Do not place the black lettering of the primary set on dark surfaces or the white lettering of the dark-background set on light surfaces.
 
 The SVG files have transparent backgrounds. A white or black preview canvas added by an image viewer is not part of the artwork. Preserve transparency when placing the files in other designs.
 
 ## 9. Technical notes
 
-The eight files were checked for XML well-formedness and rendered successfully from their supplied SVG source. The three standalone lettering files were also given `viewBox` attributes matching their original canvas dimensions, so all eight assets now expose a scalable coordinate system without changing their path artwork.
+The eight primary files were checked for XML well-formedness and rendered successfully from their supplied SVG source. The eight dark-background counterparts were derived from those validated files and preserve their vector path data. The three standalone lettering files were also given `viewBox` attributes matching their original canvas dimensions, so all eight assets now expose a scalable coordinate system without changing their path artwork.
 
-- All eight files are vector SVGs built from path artwork.
-- All eight files define a `viewBox` and preserve their intended proportions.
+- All sixteen assets are vector SVGs built from path artwork.
+- All sixteen files define a `viewBox` and preserve their intended proportions.
 - The text assets use explicit width and height attributes as well as their matching `viewBox` values.
 - The text is represented by vector paths rather than live SVG text. The artwork therefore does not depend on a locally installed font, but its characters cannot be edited as text within these files.
-- The SVGs do not contain embedded raster images, external image references, scripts, or full-canvas background shapes.
-- All eight SVG files include embedded `<title>` and `<desc>` elements with `aria-labelledby` on the root SVG element. When using a logo in a web page, still check the accessibility behaviour of the surrounding implementation and provide appropriate alternative text when the SVG is embedded as an image.
+- The sixteen SVGs do not contain embedded raster images, external image references, scripts, or full-canvas background shapes.
+- All sixteen SVG files include embedded `<title>` and `<desc>` elements with `aria-labelledby` on the root SVG element. When using a logo in a web page, still check the accessibility behaviour of the surrounding implementation and provide appropriate alternative text when the SVG is embedded as an image.
 
 These technical notes describe the supplied files. They do not authorize changes to their paths, dimensions, or visual construction.
 
@@ -168,13 +175,22 @@ The copyright license does **not** grant trademark rights in the SOLAV name, sym
 
 ## 11. Package contents
 
-The identity package contains this README, the license notice, and the eight supplied SVG assets:
+The identity package contains this README, the license notice, eight primary SVG assets, and eight dark-background counterparts:
 
 ```text
 visual-identity/
 ├── LICENSE
 ├── README.md
 └── svg/
+    ├── dark-mode/
+    │   ├── solav-brand-signature.svg
+    │   ├── solav-lockup-horizontal.svg
+    │   ├── solav-lockup-stacked.svg
+    │   ├── solav-primary-symbol.svg
+    │   ├── solav-social-avatar.svg
+    │   ├── solav-text-descriptor.svg
+    │   ├── solav-text-name.svg
+    │   └── solav-text-tagline.svg
     ├── solav-brand-signature.svg
     ├── solav-lockup-horizontal.svg
     ├── solav-lockup-stacked.svg
@@ -185,7 +201,7 @@ visual-identity/
     └── solav-text-tagline.svg
 ```
 
-No PNG, PDF, font file, mockup, or additional logo variation is included in this package. The supplied SVGs remain the master identity assets.
+No PNG, PDF, font file, or mockup is included in this package. Both colourways are maintained as SVG master assets.
 
 ---
 
