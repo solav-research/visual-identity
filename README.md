@@ -154,9 +154,21 @@ The eight files were checked for XML well-formedness and rendered successfully f
 
 These technical notes describe the supplied files. They do not authorize changes to their paths, dimensions, or visual construction.
 
-## 10. Package contents
+## 10. Licensing and attribution
 
-The identity package is intentionally limited to the README and the eight supplied SVGs:
+The README and the eight supplied SVG assets in this repository are licensed under the **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** license, unless a file is expressly identified otherwise.
+
+This permits redistribution of the unmodified materials, including for commercial purposes, with appropriate attribution and a link to the license. Adapted versions may not be distributed under this license. For the full terms, see the [LICENSE](LICENSE) file and the [official legal code](https://creativecommons.org/licenses/by-nd/4.0/legalcode).
+
+Suggested attribution:
+
+> SOLAV Research & Publishing Initiative — Visual Identity. Licensed under CC BY-ND 4.0.
+
+The copyright license does **not** grant trademark rights in the SOLAV name, symbol, logo, or identity. It does not authorize use that falsely suggests affiliation, sponsorship, endorsement, or official representation. See the trademark and identity notice in [LICENSE](LICENSE). The license does not restrict uses independently permitted by applicable law.
+
+## 11. Package contents
+
+The identity package contains this README, the license notice, and the eight supplied SVG assets:
 
 ```text
 visual-identity/
