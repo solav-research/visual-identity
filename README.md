@@ -143,11 +143,11 @@ The SVG files have transparent backgrounds. A white or black preview canvas adde
 
 ## 9. Technical notes
 
-The eight files were checked for XML well-formedness and rendered successfully from their supplied SVG source.
+The eight files were checked for XML well-formedness and rendered successfully from their supplied SVG source. The three standalone lettering files were also given `viewBox` attributes matching their original canvas dimensions, so all eight assets now expose a scalable coordinate system without changing their path artwork.
 
 - All eight files are vector SVGs built from path artwork.
-- The five main identity files define a `viewBox` and preserve their stated aspect ratios.
-- The three standalone lettering files use explicit width and height attributes but do not declare a `viewBox`. They render at their supplied dimensions; this is a source-structure difference, not a rendering failure.
+- All eight files define a `viewBox` and preserve their intended proportions.
+- The text assets use explicit width and height attributes as well as their matching `viewBox` values.
 - The text is represented by vector paths rather than live SVG text. The artwork therefore does not depend on a locally installed font, but its characters cannot be edited as text within these files.
 - The SVGs do not contain embedded raster images, external image references, scripts, or full-canvas background shapes.
 - The files do not currently contain SVG `<title>` or `<desc>` accessibility elements. When using a logo in a web page, provide an appropriate accessible name or alternative text in the surrounding implementation.
