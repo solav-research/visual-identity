@@ -1,0 +1,180 @@
+# SOLAV Visual Identity
+
+*The visual identity of SOLAV Research & Publishing Initiative*  
+**Identity guide and SVG asset reference**  
+**Current edition:** December 2026
+
+---
+
+## 1. The identity at a glance
+
+The visual identity of **SOLAV Research & Publishing Initiative** is built around a distinctive flowing symbol, a clear typographic signature, and a concise statement of purpose.
+
+Its central mark is an abstract, flowing **S-shaped form**. The symbol is paired with the name **SOLAV**, the descriptor **RESEARCH & PUBLISHING INITIATIVE**, and the established slogan:
+
+> **Advancing open research and scholarly communication.**
+
+Together, these elements form one coherent identity family. The different files in this package are not competing logos or unrelated design concepts. They are carefully composed ways of presenting the same identity in different settings.
+
+The identity is deliberately compact: one recognizable symbol, one typographic voice, one descriptor, and one slogan. Its strength comes from consistency rather than from a large collection of decorative variations.
+
+## 2. The story and development of the identity
+
+The first consolidated visual identity takes shape in **December 2026**. Its development follows a simple principle: give SOLAV a recognizable visual language that can remain consistent across its digital presence, publications, documents, and communications.
+
+At the centre of that language is the flowing S-shaped mark. Rather than introducing a different emblem for every use, the identity keeps one central form and adapts its composition to the space in which it appears. The Primary Symbol provides the principal standalone mark; the Social Avatar gives the same mark more surrounding space for circular profile crops; and the horizontal, stacked, and full-signature compositions bring the name and words into the system.
+
+The result is a small but complete family. Each composition has a distinct practical role, while the symbol, colours, letterforms, and wording keep them recognizably connected.
+
+This approach gives the identity room to grow without losing its visual continuity. Future applications can be developed around the established elements rather than by repeatedly replacing or reinventing them.
+
+## 3. What the symbol expresses
+
+The symbol is an abstract graphic form, not a literal illustration of an object. Its character comes from a broad curved body, a tapered flowing silhouette, open internal channels, and a fine highlight that follows the movement of the shape.
+
+The form can be read as a continuous movement: a line that bends, passes through open space, and continues forward. Its layered curves suggest connection and development, while the open spaces keep the mark from feeling closed or rigid. The result is a symbol with movement and direction, but also with restraint.
+
+That visual reading sits naturally beside SOLAV's purpose. Research develops through questions, examination, exchange, correction, and the gradual formation of understanding. Scholarly communication gives those ideas room to be expressed, challenged, shared, and advanced. The symbol's flowing structure offers a visual counterpart to that continuing process.
+
+This is an interpretive reading of the artwork, not a claim that the symbol depicts one specific object or has only one possible meaning.
+
+## 4. Colour and visual character
+
+The symbol uses a carefully graduated green rather than a single flat fill. The transition moves from a light, muted green into a deeper and more grounded tone:
+
+| Colour | Current role in the supplied SVG artwork |
+|---|---|
+| `#8FB8A9` | First stop of the main symbol gradient |
+| `#286C62` | Middle stop of the main symbol gradient |
+| `#20584F` | Final stop of the main symbol gradient |
+| `#A8D0C2` | Lighter highlight-gradient colour |
+| `#B9DCCF` | Central highlight-gradient colour |
+
+The main gradient uses three stops: `#8FB8A9` at 0%, `#286C62` at 48%, and `#20584F` at 100%. The inner highlight uses a lighter gradient: `#A8D0C2` at 0% with 0.05 opacity, `#B9DCCF` at 45% with 0.82 opacity, and `#A8D0C2` at 100% with 0.12 opacity. It is a separate, restrained stroke with rounded ends and a source stroke width of 8.2 SVG coordinate units; it should remain part of the mark.
+
+The gradual change from lighter to deeper green gives the symbol visual depth without requiring extra outlines, shadows, or decorative effects. The green treatment is the defining colour feature of the supplied mark.
+
+The text paths in the supplied logo files are currently black. This describes the delivered artwork; it should not be read as a complete supporting colour palette for every future document, interface, or background. A wider system of text, neutral, and background colours is not defined by this eight-file package.
+
+## 5. Typography and wording
+
+### Typeface
+
+**Manrope** is the approved typeface for the visual identity and its official visual communication.
+
+The intended typographic hierarchy is:
+
+| Element | Typeface direction | Treatment |
+|---|---|---|
+| SOLAV wordmark | Manrope Bold or ExtraBold | Uppercase |
+| Descriptor | Manrope Medium | Uppercase, with restrained letter spacing |
+| Slogan | Manrope Regular or Medium | Sentence case |
+
+The wordmark is the strongest typographic element. The descriptor supports it at a smaller scale, while the slogan is the lighter verbal extension used in the full signature. Alignment and spacing should be adjusted optically; letterforms must not be stretched, compressed, or otherwise distorted.
+
+The supplied text artwork is converted into vector paths. This keeps the appearance consistent when the files are opened on systems that do not have Manrope installed. It also means the words are not directly editable as text inside these SVG files. For any future editable reconstruction, Manrope should be used as the typeface.
+
+### Descriptor
+
+> **RESEARCH & PUBLISHING INITIATIVE**
+
+The descriptor identifies the nature of the initiative alongside the SOLAV name. It appears in the horizontal and stacked lockups and in the full brand signature.
+
+### Slogan
+
+> **Advancing open research and scholarly communication.**
+
+The slogan expresses the initiative's direction in one sentence. “Advancing” conveys continuing effort and development; “open research” identifies the commitment to openness in the creation and sharing of knowledge; and “scholarly communication” places that commitment within the wider exchange of research and ideas.
+
+The wording and final period are part of the established form. They should be reproduced exactly in official use.
+
+## 6. The eight SVG assets
+
+This package contains **eight SVG files** and no PNG exports. SVG is the master format for this identity because it preserves vector artwork and allows the files to be resized without raster pixelation.
+
+### Main identity compositions
+
+| File | Purpose and recommended use | Dimensions / proportion |
+|---|---|---|
+| `solav-primary-symbol.svg` | Principal standalone symbol. Use when the SOLAV name is already clear from the surrounding context. | 1200 × 1200 · 1:1 |
+| `solav-social-avatar.svg` | Avatar-specific version of the same symbol, with more surrounding clear space for profile images and circular crops. Use this instead of circularly cropping the Primary Symbol. | 1200 × 1200 · 1:1 |
+| `solav-lockup-horizontal.svg` | Horizontal arrangement of the symbol, SOLAV wordmark, and descriptor. Suitable for wide headers and horizontal placements. It does not include the slogan. | 4500 × 1000 · 9:2 |
+| `solav-lockup-stacked.svg` | Stacked arrangement of the symbol, SOLAV wordmark, and descriptor. Suitable when a centred composition is more appropriate. It does not include the slogan. | 3000 × 1500 · 2:1 |
+| `solav-brand-signature.svg` | Full signature containing the symbol, wordmark, descriptor, and complete slogan. Use when the full verbal identity is required. | 3500 × 2000 · 7:4 |
+
+### Standalone lettering assets
+
+| File | Purpose |
+|---|---|
+| `solav-text-name.svg` | Outlined SOLAV wordmark for reuse as a separate vector element. |
+| `solav-text-descriptor.svg` | Outlined descriptor for reuse as a separate vector element. |
+| `solav-text-tagline.svg` | Outlined slogan for reuse as a separate vector element. |
+
+The three standalone lettering files are supporting components of the same identity system. They are not additional logo concepts. Use them when a layout requires an individual text element and the relevant complete lockup is not the appropriate composition.
+
+## 7. Choosing the right composition
+
+Use the **Primary Symbol** when a compact, standalone mark is sufficient and the identity is already clear.
+
+Use the **Social Avatar** for profile images and services that apply circular or rounded cropping. Its additional internal space is intentional and should be preserved.
+
+Use the **Horizontal Lockup** for wide placements such as website headers, document headers, and horizontal signatures.
+
+Use the **Stacked Lockup** when the available space or surrounding layout favours a centred composition.
+
+Use the **Brand Signature** when the full name, descriptor, and slogan should appear together. It is the most complete expression of the identity, but the slogan should not be forced into small spaces where it becomes difficult to read.
+
+The standalone text files are components for controlled reuse, not substitutes for the complete logo compositions in ordinary identity placements.
+
+## 8. Consistent use
+
+To preserve the identity:
+
+1. Keep the proportions of every SVG unchanged. Scale proportionally; never stretch or compress the artwork.
+2. Preserve the green gradients and the fine inner highlight. Do not remove, flatten, or independently reposition them.
+3. Use the Social Avatar for circular profile contexts. Do not create it by cropping the Primary Symbol.
+4. Keep the exact wordmark, descriptor, and slogan wording.
+5. Use Manrope when creating or revising editable typography.
+6. Keep the symbol, name, descriptor, and slogan visually aligned and appropriately spaced.
+7. Do not add unapproved shadows, outlines, textures, extra colours, or decorative effects.
+8. Do not treat the five supplied logo compositions and the three standalone lettering assets as eight separate logo concepts.
+
+The SVG files have transparent backgrounds. A white or black preview canvas added by an image viewer is not part of the artwork. Preserve transparency when placing the files in other designs.
+
+## 9. Technical notes
+
+The eight files were checked for XML well-formedness and rendered successfully from their supplied SVG source.
+
+- All eight files are vector SVGs built from path artwork.
+- The five main identity files define a `viewBox` and preserve their stated aspect ratios.
+- The three standalone lettering files use explicit width and height attributes but do not declare a `viewBox`. They render at their supplied dimensions; this is a source-structure difference, not a rendering failure.
+- The text is represented by vector paths rather than live SVG text. The artwork therefore does not depend on a locally installed font, but its characters cannot be edited as text within these files.
+- The SVGs do not contain embedded raster images, external image references, scripts, or full-canvas background shapes.
+- The files do not currently contain SVG `<title>` or `<desc>` accessibility elements. When using a logo in a web page, provide an appropriate accessible name or alternative text in the surrounding implementation.
+
+These technical notes describe the supplied files. They do not authorize changes to their paths, dimensions, or visual construction.
+
+## 10. Package contents
+
+The identity package is intentionally limited to the README and the eight supplied SVGs:
+
+```text
+visual-identity/
+├── README.md
+└── svg/
+    ├── solav-brand-signature.svg
+    ├── solav-lockup-horizontal.svg
+    ├── solav-lockup-stacked.svg
+    ├── solav-primary-symbol.svg
+    ├── solav-social-avatar.svg
+    ├── solav-text-descriptor.svg
+    ├── solav-text-name.svg
+    └── solav-text-tagline.svg
+```
+
+No PNG, PDF, font file, mockup, or additional logo variation is included in this package. The supplied SVGs remain the master identity assets.
+
+---
+
+**SOLAV Research & Publishing Initiative**  
+*Advancing open research and scholarly communication.*
