@@ -137,7 +137,7 @@ The standalone text files are components for controlled reuse, not substitutes f
 To preserve the identity:
 
 1. Keep the proportions of every SVG unchanged. Scale proportionally; never stretch or compress the artwork.
-2. Preserve the green gradients and the fine inner highlight. Do not remove, flatten, or independently reposition them.
+2. Preserve the defining colour treatment of the selected counterpart: the green gradients and fine light highlight in the primary set, or the white fills and dark inner highlight in the dark-background set. Do not remove, flatten, or independently reposition these elements.
 3. Use the Social Avatar for circular profile contexts. Do not create it by cropping the Primary Symbol.
 4. Keep the exact wordmark, descriptor, and slogan wording.
 5. Use Manrope when creating or revising editable typography.
@@ -150,7 +150,7 @@ The SVG files have transparent backgrounds. A white or black preview canvas adde
 
 ## 9. Technical notes
 
-The eight primary files were checked for XML well-formedness and rendered successfully from their supplied SVG source. The eight dark-background counterparts were derived from those validated files and preserve their vector path data. The three standalone lettering files were also given `viewBox` attributes matching their original canvas dimensions, so all eight assets now expose a scalable coordinate system without changing their path artwork.
+The eight primary files were checked for XML well-formedness and rendered successfully from their supplied SVG source. The eight dark-background counterparts were derived from those validated files and preserve their vector path data. The three standalone lettering files were also given `viewBox` attributes matching their original canvas dimensions, so all sixteen assets now expose a scalable coordinate system without changing their path artwork.
 
 - All sixteen assets are vector SVGs built from path artwork.
 - All sixteen files define a `viewBox` and preserve their intended proportions.
@@ -163,7 +163,7 @@ These technical notes describe the supplied files. They do not authorize changes
 
 ## 10. Licensing and attribution
 
-The README and the eight supplied SVG assets in this repository are licensed under the **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** license, unless a file is expressly identified otherwise.
+The README and the sixteen SVG assets in this repository (eight primary assets and eight dark-background counterparts) are licensed under the **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** license, unless a file is expressly identified otherwise.
 
 This permits redistribution of the unmodified materials, including for commercial purposes, with appropriate attribution and a link to the license. Adapted versions may not be distributed under this license. For the full terms, see the [LICENSE](LICENSE) file and the [official legal code](https://creativecommons.org/licenses/by-nd/4.0/legalcode).
 
