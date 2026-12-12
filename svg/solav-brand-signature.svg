@@ -1,4 +1,6 @@
-<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3500 2000" width="3500" height="2000">
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3500 2000" width="3500" height="2000" role="img" aria-labelledby="solav-brand-title solav-brand-desc">
+<title id="solav-brand-title">SOLAV full brand signature</title>
+<desc id="solav-brand-desc">The SOLAV symbol, wordmark, descriptor, and slogan together.</desc>
 	<defs>
 		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(909.858,872.058,-1227.234,1280.429,1307.149,217.449)">
 			<stop offset="0" stop-color="#8fb8a9"/>
