@@ -150,7 +150,7 @@ The eight files were checked for XML well-formedness and rendered successfully f
 - The text assets use explicit width and height attributes as well as their matching `viewBox` values.
 - The text is represented by vector paths rather than live SVG text. The artwork therefore does not depend on a locally installed font, but its characters cannot be edited as text within these files.
 - The SVGs do not contain embedded raster images, external image references, scripts, or full-canvas background shapes.
-- The files do not currently contain SVG `<title>` or `<desc>` accessibility elements. When using a logo in a web page, provide an appropriate accessible name or alternative text in the surrounding implementation.
+- All eight SVG files include embedded `<title>` and `<desc>` elements with `aria-labelledby` on the root SVG element. When using a logo in a web page, still check the accessibility behaviour of the surrounding implementation and provide appropriate alternative text when the SVG is embedded as an image.
 
 These technical notes describe the supplied files. They do not authorize changes to their paths, dimensions, or visual construction.
 
