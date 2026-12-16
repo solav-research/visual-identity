@@ -148,7 +148,19 @@ To preserve the identity:
 
 The SVG files have transparent backgrounds. A white or black preview canvas added by an image viewer is not part of the artwork. Preserve transparency when placing the files in other designs.
 
-## 9. Technical notes
+## 9. Digital documentation icons
+
+Some official GitHub README pages use a restrained set of supporting Bootstrap Icons to identify major content areas. These icons are visual navigation aids only: they are not SOLAV logos, symbols, or standalone brand marks, and they are not included among the sixteen SVG assets in this visual identity package.
+
+The current curated icon set is maintained separately in the [SOLAV organization profile assets](https://github.com/solav-research/.github/tree/main/profile/assets/bootstrap-icons). It includes `journal-check`, `book-half`, `shield-check`, and `people`, each with light- and dark-appearance variants.
+
+For the light GitHub appearance, the icons use **`#286C62`**. For the dark appearance, they use **`#8CCFC1`**. The mint tone is a supporting display accent for small documentation icons only. It does not replace, modify, or extend the defining logo gradient or establish a broader logo colour palette.
+
+The README implementations use GitHub's `#gh-light-mode-only` and `#gh-dark-mode-only` image URL fragments so the corresponding icon variant follows the viewer's selected GitHub appearance. See [GitHub's theme-context documentation](https://github.blog/changelog/2021-11-24-specify-theme-context-for-images-in-markdown/).
+
+Use these icons sparingly to identify major sections rather than as decoration in every paragraph. The Bootstrap Icons assets are distributed separately under the MIT License; a copy of the applicable notice is included with the [icon assets](https://github.com/solav-research/.github/blob/main/profile/assets/bootstrap-icons/LICENSE.txt). They are separate from this repository's CC BY-ND 4.0 identity assets and are not part of the SOLAV logo package.
+
+## 10. Technical notes
 
 The eight primary files were checked for XML well-formedness and rendered successfully from their supplied SVG source. The eight dark-background counterparts were derived from those validated files and preserve their vector path data. The three standalone lettering files were also given `viewBox` attributes matching their original canvas dimensions, so all sixteen assets now expose a scalable coordinate system without changing their path artwork.
 
@@ -161,7 +173,7 @@ The eight primary files were checked for XML well-formedness and rendered succes
 
 These technical notes describe the supplied files. They do not authorize changes to their paths, dimensions, or visual construction.
 
-## 10. Licensing and attribution
+## 11. Licensing and attribution
 
 The README and the sixteen SVG assets in this repository (eight primary assets and eight dark-background counterparts) are licensed under the **Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)** license, unless a file is expressly identified otherwise.
 
@@ -173,9 +185,9 @@ Suggested attribution:
 
 The copyright license does **not** grant trademark rights in the SOLAV name, symbol, logo, or identity. It does not authorize use that falsely suggests affiliation, sponsorship, endorsement, or official representation. See the trademark and identity notice in [LICENSE](LICENSE). The license does not restrict uses independently permitted by applicable law.
 
-## 11. Package contents
+## 12. Package contents
 
-The identity package contains this README, the license notice, eight primary SVG assets, and eight dark-background counterparts:
+The identity package in this repository contains this README, the license notice, eight primary SVG assets, and eight dark-background counterparts. Supplementary GitHub README icons are maintained separately in the organization profile repository:
 
 ```text
 visual-identity/
