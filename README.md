@@ -18,6 +18,21 @@ Together, these elements form one coherent identity family. The different files 
 
 The identity is deliberately compact: one recognizable symbol, one typographic voice, one descriptor, and one slogan. Its strength comes from consistency rather than from a large collection of decorative variations.
 
+### Visual preview
+
+The following previews use the same approved artwork in the appropriate GitHub light or dark appearance.
+
+<p align="center">
+  <img src="svg/solav-lockup-horizontal.svg#gh-light-mode-only" alt="SOLAV horizontal lockup on a light appearance" width="620" />
+  <img src="svg/dark-mode/solav-lockup-horizontal.svg#gh-dark-mode-only" alt="SOLAV horizontal lockup on a dark appearance" width="620" />
+</p>
+<p align="center">
+  <img src="svg/solav-social-avatar.svg#gh-light-mode-only" alt="SOLAV social avatar on a light appearance" width="120" />
+  <img src="svg/dark-mode/solav-social-avatar.svg#gh-dark-mode-only" alt="SOLAV social avatar on a dark appearance" width="120" />
+</p>
+
+[Browse all primary and dark-background SVG assets](svg/).
+
 ## 2. The story and development of the identity
 
 The first consolidated visual identity takes shape in **December 2026**. Its development follows a simple principle: give SOLAV a recognizable visual language that can remain consistent across its digital presence, publications, documents, and communications.
