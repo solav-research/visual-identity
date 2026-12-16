@@ -152,7 +152,7 @@ The SVG files have transparent backgrounds. A white or black preview canvas adde
 
 Some official GitHub README pages use a restrained set of supporting Bootstrap Icons to identify major content areas. These icons are visual navigation aids only: they are not SOLAV logos, symbols, or standalone brand marks, and they are not included among the sixteen SVG assets in this visual identity package.
 
-The current curated icon set is maintained separately in the [SOLAV organization profile assets](https://github.com/solav-research/.github/tree/main/profile/assets/bootstrap-icons). It includes `journal-check`, `book-half`, `shield-check`, and `people`, each with light- and dark-appearance variants.
+The current curated icon set uses four glyphs from [Bootstrap Icons v1.13.1](https://github.com/twbs/icons/tree/v1.13.1/icons) and is maintained separately in the [SOLAV organization profile assets](https://github.com/solav-research/.github/tree/main/profile/assets/bootstrap-icons). It includes `journal-check`, `book-half`, `shield-check`, and `people`, each with light- and dark-appearance variants.
 
 For the light GitHub appearance, the icons use **`#286C62`**. For the dark appearance, they use **`#8CCFC1`**. The mint tone is a supporting display accent for small documentation icons only. It does not replace, modify, or extend the defining logo gradient or establish a broader logo colour palette.
 
